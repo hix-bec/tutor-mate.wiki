@@ -3,8 +3,8 @@
 | Who | Target | Summary of findings |
 | --- | --- | --- |
 | Arijit | Local tutors in Asansol/Kolkata |  |
-| Shantanu | UK based tutors |  |
 | Arindam | Chandu |  |
+| Shantanu | UK based tutors |  |
 | Sujoy | ? | |
 
 ***
